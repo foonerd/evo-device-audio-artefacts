@@ -1,0 +1,8 @@
+schema_version = 0
+kind = "ui-runtime"
+piece = "evo-ui-runtime"
+version = "0.1.13.4"
+target = "armv7-unknown-linux-gnueabihf"
+built_at = "2026-12-11T21:38:04Z"
+publisher = "org.evoframework"
+git_rev = "1f11ce3ed315e9ae53ca3a23298c31a91284b044"
