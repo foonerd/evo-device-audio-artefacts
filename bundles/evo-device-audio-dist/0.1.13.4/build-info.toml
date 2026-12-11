@@ -1,0 +1,7 @@
+schema_version = 0
+kind = "audio-dist"
+piece = "evo-device-audio-dist"
+version = "0.1.13.4"
+built_at = "2026-12-11T21:03:25Z"
+publisher = "org.evoframework"
+git_rev = "e556d08ebf98ab17b3e6f232908a17717a7b608c"
