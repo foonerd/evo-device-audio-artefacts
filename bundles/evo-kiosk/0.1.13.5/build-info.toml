@@ -1,0 +1,7 @@
+schema_version = 0
+kind = "kiosk-session"
+piece = "evo-kiosk"
+version = "0.1.13.5"
+built_at = "2026-12-12T08:04:56Z"
+publisher = "org.evoframework"
+git_rev = "af1f88c7bd720485aa31d15d766c3c9484041a4b"
