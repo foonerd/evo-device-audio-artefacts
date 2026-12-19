@@ -1,0 +1,7 @@
+schema_version = 0
+kind = "boot-theme"
+piece = "evo-device-boot"
+version = "0.1.14.0"
+built_at = "2026-12-19T15:45:56Z"
+publisher = "org.evoframework"
+git_rev = "5210274f719ab90025633a7f08cd9fb340cb9b1e"
