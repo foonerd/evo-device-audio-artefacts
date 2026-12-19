@@ -1,11 +1,11 @@
 [host]
-release = "0.1.13.10"
+release = "0.1.14.0"
 architecture = "x86_64"
-built_at_utc = "2026-12-19T10:46:56Z"
+built_at_utc = "2026-12-19T15:38:01Z"
 public_key_fingerprint = "sha256:9cd7d7381ee7c2b3bfa490b39077afdc925192299dda661ef94dddba71e574da"
 schema_version = 1
-expires_at = "2027-03-19T11:33:35Z"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/host-files/0.1.13.10/x86_64-unknown-linux-gnu/evo-host-files-0.1.13.10-x86_64-unknown-linux-gnu.tar.gz"
+expires_at = "2027-03-19T16:24:39Z"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/host-files/0.1.14.0/x86_64-unknown-linux-gnu/evo-host-files-0.1.14.0-x86_64-unknown-linux-gnu.tar.gz"
 sha256 = "37fb7f657c177c83f7595187cf2d4518e39f7e3cfce7d60bd817c655be4ae76b"
 
 [[files]]
