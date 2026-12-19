@@ -1,0 +1,69 @@
+[host]
+release = "0.1.13.10"
+architecture = "aarch64"
+built_at_utc = "2026-12-19T10:46:56Z"
+public_key_fingerprint = "sha256:9cd7d7381ee7c2b3bfa490b39077afdc925192299dda661ef94dddba71e574da"
+schema_version = 1
+expires_at = "2027-03-19T11:33:35Z"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/host-files/0.1.13.10/aarch64-unknown-linux-gnu/evo-host-files-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "37fb7f657c177c83f7595187cf2d4518e39f7e3cfce7d60bd817c655be4ae76b"
+
+[[files]]
+kind = "bin"
+name = "evo-captive-probe"
+sha256 = "131703d6c21b4d2a85874c44cb55a5df8d1549b1cb80575fd93dc5050532d7d3"
+
+[[files]]
+kind = "bin"
+name = "evo-rtc-wake"
+sha256 = "1842635613c2b48e86447759617c86fbd81b0bbef27965641ee7de09df17d1df"
+
+[[files]]
+kind = "bin"
+name = "evo-set-timezone"
+sha256 = "fce852f3437d08b1956834def6c98d526e35d243249850337b53b2bf05b36f3d"
+
+[[files]]
+kind = "sudoers"
+name = "evo-hardware-audio"
+sha256 = "b11710cd46d8eaa1d34ba02751991f33191de8f8592cd30b12840c8c595f5450"
+
+[[files]]
+kind = "sudoers"
+name = "evo-mpd-restart"
+sha256 = "c7a8a8b5ef4385e57a03bc3c54b16d2cc3bfdc03b9193748cd95b48ec3871ace"
+
+[[files]]
+kind = "sudoers"
+name = "evo-network-captive"
+sha256 = "e1e97b1070e0d840772b3d6b6a9668553e684f9122ce203bbdce352b8bcf28f8"
+
+[[files]]
+kind = "sudoers"
+name = "evo-network-nm"
+sha256 = "c908ff930b408796c7616914046c77c6d40cef8906555ac383f389e96713c3f5"
+
+[[files]]
+kind = "sudoers"
+name = "evo-rtc-wake"
+sha256 = "b07755497a415461ec4a7e58a14f6889244ebd419dd6dad32bf0ccad55ed8785"
+
+[[files]]
+kind = "sudoers"
+name = "evo-set-kiosk-password"
+sha256 = "8cae4978568023e25b9bf5e03dc30b0c6e5bb3b3e97bf0451c541042464022bd"
+
+[[files]]
+kind = "sudoers"
+name = "evo-set-timezone"
+sha256 = "86676940365225d7c71d48b1979a81ff4fb2789d5b048d77fb77c665b3660fc6"
+
+[[files]]
+kind = "sudoers"
+name = "evo-system-kiosk"
+sha256 = "f7cfd41c72e4f76d0ce9936dce77249ec0df2ae86905bb4709b1ff418a8ee805"
+
+[[files]]
+kind = "sudoers"
+name = "evo-system-power"
+sha256 = "5cdfcbd3bc3a6a9312e1037a8c715dc176071c5ffea0d5f7e5aed92f8a80e58d"

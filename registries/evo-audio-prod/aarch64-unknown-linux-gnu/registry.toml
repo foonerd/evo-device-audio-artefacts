@@ -3,8 +3,8 @@ name = "evo-audio-prod"
 maintainer = "org.evoframework"
 public_key_fingerprint = "sha256:9cd7d7381ee7c2b3bfa490b39077afdc925192299dda661ef94dddba71e574da"
 schema_version = 1
-generated_at = "2026-10-30T20:34:08Z"
-expires_at = "2027-01-28T20:34:08Z"
+generated_at = "2026-12-19T11:33:35Z"
+expires_at = "2027-03-19T11:33:35Z"
 manifest_url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/registries/evo-audio-prod/aarch64-unknown-linux-gnu/registry.toml"
 signature_url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/registries/evo-audio-prod/aarch64-unknown-linux-gnu/registry.sig"
 
@@ -15,9 +15,9 @@ trust_class = "platform"
 architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
-version = "0.1.1"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.alarm/aarch64-unknown-linux-gnu/org.evoframework.alarm-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "141e133e0dbf9becd78f63957b08d4841bf0ade6c3d3a998eff1770180f44741"
+version = "0.1.2"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.alarm/aarch64-unknown-linux-gnu/org.evoframework.alarm-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "8829db583e4a0515f87363bdde8216754b3f504b4b9c920520c078cdc9188c4e"
 
 [[plugins]]
 name = "org.evoframework.artwork.local"
@@ -27,8 +27,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.1"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.artwork.local/aarch64-unknown-linux-gnu/org.evoframework.artwork.local-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "8bbf3909f6d9b5dda463db0a10f6cada2a1efcde26c96c5281ba5baa004418f9"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.artwork.local/aarch64-unknown-linux-gnu/org.evoframework.artwork.local-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "a5bb6847de7aabfdc98c03f1408ad325ca9c049e075f04cc5cb2359b04290b4c"
 
 [[plugins]]
 name = "org.evoframework.artwork.online"
@@ -38,8 +38,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.artwork.online/aarch64-unknown-linux-gnu/org.evoframework.artwork.online-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "7e4a692a08048fc72aa5584108237ca50fdd818773634495d3c9fbc1a8ebcdbb"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.artwork.online/aarch64-unknown-linux-gnu/org.evoframework.artwork.online-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "6b5f2557a31d9681f40c518e18421b66e13b4d7db8d8023a6e9915d67ce1ef29"
 
 [[plugins]]
 name = "org.evoframework.audio.terminus"
@@ -49,8 +49,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.audio.terminus/aarch64-unknown-linux-gnu/org.evoframework.audio.terminus-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "acd9f076e05212d77b3396c28a66875c0ce6695e60bc1d4ff639daf7eefb7e3b"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.audio.terminus/aarch64-unknown-linux-gnu/org.evoframework.audio.terminus-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "36e0cbf58d5ac1f611e69df4d3cded177df748cbc9fc0e7a609f8ccb1ff5deee"
 
 [[plugins]]
 name = "org.evoframework.composition.alsa"
@@ -60,8 +60,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.composition.alsa/aarch64-unknown-linux-gnu/org.evoframework.composition.alsa-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "32cbf6217ad7889900d3f438cbc55f5440adeac327841b29a61b098f251fe029"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.composition.alsa/aarch64-unknown-linux-gnu/org.evoframework.composition.alsa-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "4a924392df5472e4771f18df243dabb5883f81c89bd1566fad0a6f40a0da79e5"
 
 [[plugins]]
 name = "org.evoframework.delivery.alsa"
@@ -70,9 +70,9 @@ trust_class = "platform"
 architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
-version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.delivery.alsa/aarch64-unknown-linux-gnu/org.evoframework.delivery.alsa-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "a6de56e5f0c7cc6f87d8ac4c67b18a8abd166b23b48edfcbe86949e4a6cf2ba8"
+version = "0.1.1"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.delivery.alsa/aarch64-unknown-linux-gnu/org.evoframework.delivery.alsa-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "5007b5eeec5cdc60e9cf1ef727558aa61f1bca1cffdf8b98973880cdf01c6aab"
 
 [[plugins]]
 name = "org.evoframework.hardware.audio-config"
@@ -82,8 +82,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.hardware.audio-config/aarch64-unknown-linux-gnu/org.evoframework.hardware.audio-config-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "3a4f185acc8aa01ef482a5ba2fd3f2664ec9258a4aa65e6bc0a0f5cdc805cadf"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.hardware.audio-config/aarch64-unknown-linux-gnu/org.evoframework.hardware.audio-config-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "7e4be5f62864d66e9da90f2da27c48bcd3cd198418e51879991d30bd52ce8f44"
 
 [[plugins]]
 name = "org.evoframework.identity.locale"
@@ -92,9 +92,9 @@ trust_class = "platform"
 architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
-version = "0.1.1"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.identity.locale/aarch64-unknown-linux-gnu/org.evoframework.identity.locale-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "5d0acc4703c84fa2902ad5f213b10a0f02863d0e3eee1456f464a533fe4384b5"
+version = "0.1.2"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.identity.locale/aarch64-unknown-linux-gnu/org.evoframework.identity.locale-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "75de213698146fff52172d02fab3c74553b30cf9fc9e7b9a2a122aa34261384b"
 
 [[plugins]]
 name = "org.evoframework.metadata.local"
@@ -104,8 +104,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.2"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.metadata.local/aarch64-unknown-linux-gnu/org.evoframework.metadata.local-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "1d66ead9c42aeef1b06784f66e3659bb2f3f816eef72aea8f3f32149d4f31110"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.metadata.local/aarch64-unknown-linux-gnu/org.evoframework.metadata.local-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "c6202ab17cf05dfdb089f8cb55de974b5b1776003fcf2deb4a43343fe627960d"
 
 [[plugins]]
 name = "org.evoframework.metadata.online"
@@ -115,8 +115,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.metadata.online/aarch64-unknown-linux-gnu/org.evoframework.metadata.online-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "b32bbc914249c545ab5241b0dba12fa6bd637286efaaca1843e01c79702a8f59"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.metadata.online/aarch64-unknown-linux-gnu/org.evoframework.metadata.online-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "527e7f164e9f761504141cd70fa5239f3793a25382227f236e8f98008d99ad48"
 
 [[plugins]]
 name = "org.evoframework.multiroom.evo-native"
@@ -126,8 +126,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.multiroom.evo-native/aarch64-unknown-linux-gnu/org.evoframework.multiroom.evo-native-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "b9cdf093c3adb4c968460f96ac05b5acf4db10d571e5caec3f0a080bece7d49b"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.multiroom.evo-native/aarch64-unknown-linux-gnu/org.evoframework.multiroom.evo-native-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "ff01ea44c66be837851a77b561c411793da4bd3914d920b87f67d6126ae20c8b"
 
 [[plugins]]
 name = "org.evoframework.network"
@@ -137,8 +137,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.network/aarch64-unknown-linux-gnu/org.evoframework.network-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "04d87f6b9a166bef99644cb5e144c199eedce492a53033b5e03a2b2e41e1c092"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.network/aarch64-unknown-linux-gnu/org.evoframework.network-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "d6bde2da2b409ae101b4cafd51322f0cd1f044e5535c112e9f06f87e1328781f"
 
 [[plugins]]
 name = "org.evoframework.network.shares"
@@ -148,8 +148,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.network.shares/aarch64-unknown-linux-gnu/org.evoframework.network.shares-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "f89b7bc463823a1a2e496b1c6410795520feec49a4f840b412d3cf5b44d5512b"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.network.shares/aarch64-unknown-linux-gnu/org.evoframework.network.shares-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "b3f620644be7fd65c662a40c16cae5d59cbeb78162335458f30c2d2fa25aa0a4"
 
 [[plugins]]
 name = "org.evoframework.network.smb-server"
@@ -159,8 +159,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.1"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.network.smb-server/aarch64-unknown-linux-gnu/org.evoframework.network.smb-server-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "14e7072505ca8e69e9aaaba63acb6af661a280a6beed1c96e4990846b91b3d2d"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.network.smb-server/aarch64-unknown-linux-gnu/org.evoframework.network.smb-server-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "0e9e0c57e021a7b950f44b94da83409e69cc934adcb6872b10352f4e693ccd61"
 
 [[plugins]]
 name = "org.evoframework.playback.mpd"
@@ -169,9 +169,9 @@ trust_class = "platform"
 architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
-version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.playback.mpd/aarch64-unknown-linux-gnu/org.evoframework.playback.mpd-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "d14325fd04933754b074e381c219eb9e5632e4e3afaaf1721127459cd531197f"
+version = "0.1.8"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.playback.mpd/aarch64-unknown-linux-gnu/org.evoframework.playback.mpd-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "f6e567821b420d95bf7045b75a86e76e6e2b484aa657a56d16457e89d43ebf90"
 
 [[plugins]]
 name = "org.evoframework.playback.options"
@@ -180,9 +180,42 @@ trust_class = "platform"
 architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
+version = "0.1.1"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.playback.options/aarch64-unknown-linux-gnu/org.evoframework.playback.options-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "ae219494cacc2da6ddcb978bbc234bc15c5464edaf104834dc830f204456be9f"
+
+[[plugins]]
+name = "org.evoframework.receiver.airplay"
+plugin_kind = "functional"
+trust_class = "platform"
+architectures = ["aarch64-unknown-linux-gnu"]
+
+[[plugins.versions]]
+version = "0.3.3"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.receiver.airplay/aarch64-unknown-linux-gnu/org.evoframework.receiver.airplay-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "fdcfead4b3c0557905ce5b8def132ce399d02f9f5b3b975147b226f2b5fb009e"
+
+[[plugins]]
+name = "org.evoframework.receiver.bluetooth"
+plugin_kind = "functional"
+trust_class = "platform"
+architectures = ["aarch64-unknown-linux-gnu"]
+
+[[plugins.versions]]
+version = "0.4.0"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.receiver.bluetooth/aarch64-unknown-linux-gnu/org.evoframework.receiver.bluetooth-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "31bd605b67cc01c63a7178c7f733e8a61bdcf1c15373bd1c6423149b6e6c0c6b"
+
+[[plugins]]
+name = "org.evoframework.receiver.dlna"
+plugin_kind = "functional"
+trust_class = "platform"
+architectures = ["aarch64-unknown-linux-gnu"]
+
+[[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.playback.options/aarch64-unknown-linux-gnu/org.evoframework.playback.options-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "1aa2940faa836a75851f6a6b350ffcf4d67245815b503717267ad4e4693847a0"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.receiver.dlna/aarch64-unknown-linux-gnu/org.evoframework.receiver.dlna-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "20384a9fbd298e4360f1496463c0a1251a33fe95811b2d8358165e33cf33e924"
 
 [[plugins]]
 name = "org.evoframework.source.dlna"
@@ -192,8 +225,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.source.dlna/aarch64-unknown-linux-gnu/org.evoframework.source.dlna-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "f9fdb8374996926b94a24e9094327311b0d6546facc40239366cd8c890c14bb0"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.source.dlna/aarch64-unknown-linux-gnu/org.evoframework.source.dlna-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "c101ba49aea95fc971e8d138851b5ee0ce28e04c2d6989d4a1673d03c14cc5f4"
 
 [[plugins]]
 name = "org.evoframework.storage.usb"
@@ -203,8 +236,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.storage.usb/aarch64-unknown-linux-gnu/org.evoframework.storage.usb-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "59934cab1e53c98dec71d0ee354e1b365e68f1e832a28ff206358583ac8785ed"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.storage.usb/aarch64-unknown-linux-gnu/org.evoframework.storage.usb-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "81613667bc52e77923f200adbdf4eab67288beb4dee2f39fc240b0f10c8975f8"
 
 [[plugins]]
 name = "org.evoframework.system.backup"
@@ -213,9 +246,9 @@ trust_class = "platform"
 architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
-version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.backup/aarch64-unknown-linux-gnu/org.evoframework.system.backup-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "e4f724d9b61a3e43483e5113483a628305c1f10b78398ce7cc9bbe72a4e1e06e"
+version = "0.1.5"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.backup/aarch64-unknown-linux-gnu/org.evoframework.system.backup-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "8e3a4920c5c8e868ed353d30ad5d794c928e4449b6e2857dc533a2ea1fd5e048"
 
 [[plugins]]
 name = "org.evoframework.system.info"
@@ -225,8 +258,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.13"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.info/aarch64-unknown-linux-gnu/org.evoframework.system.info-0.1.13-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "e025d036988c730ce77285ebf83922e69ea6545010896183cbca2690139fba76"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.info/aarch64-unknown-linux-gnu/org.evoframework.system.info-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "0da10b7d901611144d1627421cf009c5844cfe1dc6d2071b3ba0f816fc658fba"
 
 [[plugins]]
 name = "org.evoframework.system.kiosk"
@@ -236,8 +269,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.1"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.kiosk/aarch64-unknown-linux-gnu/org.evoframework.system.kiosk-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "06a48326d856ddd208f1a02902fb9aeb1fb77e0cc159c77d853b2b4d69709cc7"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.kiosk/aarch64-unknown-linux-gnu/org.evoframework.system.kiosk-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "71424261346894afa948535ae76f6907f95ee24142a92e6ad1652b79e1c748e3"
 
 [[plugins]]
 name = "org.evoframework.system.notifications"
@@ -247,8 +280,8 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.notifications/aarch64-unknown-linux-gnu/org.evoframework.system.notifications-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "83b809e0b0db7bc7631208f9709c5f141d092d100fe08385029540242d3ac6db"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.notifications/aarch64-unknown-linux-gnu/org.evoframework.system.notifications-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "e2341d47df90d2abfa0a35b8af5906beed338e91c0d509fc05f16923e717d3fe"
 
 [[plugins]]
 name = "org.evoframework.system.power"
@@ -258,5 +291,16 @@ architectures = ["aarch64-unknown-linux-gnu"]
 
 [[plugins.versions]]
 version = "0.1.0"
-url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.power/aarch64-unknown-linux-gnu/org.evoframework.system.power-0.1.13.0-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "82566a56e6988c4c63ca8d4ae575476d7efdf318989b986df1382ff269472e1e"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.power/aarch64-unknown-linux-gnu/org.evoframework.system.power-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "7d02fa8161a355e448bfdcf15b019e97ea1bfbac7d9c4376ed213d02393de804"
+
+[[plugins]]
+name = "org.evoframework.system.updater"
+plugin_kind = "functional"
+trust_class = "platform"
+architectures = ["aarch64-unknown-linux-gnu"]
+
+[[plugins.versions]]
+version = "0.1.0"
+url = "https://raw.githubusercontent.com/foonerd/evo-device-audio-artefacts/main/bundles/org.evoframework.system.updater/aarch64-unknown-linux-gnu/org.evoframework.system.updater-0.1.13.10-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "81baeeb3dcdd3cd7c970094c3bd5a6f9fc4228e182e2faab684f7f3e564552fc"
