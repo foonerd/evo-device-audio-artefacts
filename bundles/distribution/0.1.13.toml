@@ -1,0 +1,26 @@
+schema_version = 0
+kind = "distribution-bundle"
+version = "0.1.13"
+cut = "v0.1.13.10"
+publisher = "org.evoframework"
+release_url = "https://github.com/foonerd/evo-device-audio-artefacts/releases/tag/v0.1.13.10"
+download_base = "https://github.com/foonerd/evo-device-audio-artefacts/releases/download/v0.1.13.10"
+
+[[assets]]
+target = "x86_64-unknown-linux-gnu"
+name = "evo-device-audio-x86_64-unknown-linux-gnu-0.1.13.tar.gz"
+sha256 = "f16ae43da7d66a4e7aad6c31c8b66dae3610b3813c90b1472195e1a31f914cd4"
+size = 158690241
+
+[[assets]]
+target = "aarch64-unknown-linux-gnu"
+name = "evo-device-audio-aarch64-unknown-linux-gnu-0.1.13.tar.gz"
+sha256 = "8d0bc228336d15c84f3d554875fe31ac492fd8f5b0ed45e0b8c5d473b57f383e"
+size = 151547557
+
+[[assets]]
+target = "armv7-unknown-linux-gnueabihf"
+name = "evo-device-audio-armv7-unknown-linux-gnueabihf-0.1.13.tar.gz"
+sha256 = "e0b9536d8fd6319162509c9348b841adca110cd7ef52113396f2a493f97bb7c2"
+size = 154345325
+
