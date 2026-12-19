@@ -1,0 +1,7 @@
+schema_version = 0
+kind = "ui-shell"
+piece = "evo-ui-shell"
+version = "0.1.14.0"
+built_at = "2026-12-19T16:18:00Z"
+publisher = "org.evoframework"
+git_rev = "4a9f13539746436a2bdc719aab03074eddc05814"
